@@ -10,13 +10,13 @@
     "*.js": "eslint --fix"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.30.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
     "drizzle-orm": "^0.45.2",
     "elysia": "^1.4.29",
     "elysia-mcp": "^0.1.1",
     "pino": "^10.3.1",
     "postgres": "^3.4.9",
-    "zod": "^4.4.3",
+    "zod": "^4.6.7",
     "zod-to-json-schema": "^3.25.2"
   },
   "devDependencies": {
@@ -34,8 +34,11 @@
     "prettier": "^3.9.6"
   },
   "module": "src/index.js",
-  "packageManager": "bun@1.3.14",
+  "packageManager": "bun@1.4.4",
   "engines": {
     "bun": ">=1.3.14"
+  },
+  "overrides": {
+    "minimatch@10": "^11.0.8"
   }
 }
